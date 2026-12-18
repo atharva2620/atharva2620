@@ -4,6 +4,7 @@ Software engineer at **Supply Wisdom** (Pune) and founder of **[Wani Connect](ht
 
 <p align="left">
   <a href="https://waniconnect.com">Wani Connect</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.waniconnect.app">Play Store</a> ·
   <a href="https://linkedin.com/in/atharva2620">LinkedIn</a> ·
   <a href="https://huggingface.co/atharva2620">Hugging Face</a> ·
   <a href="https://www.kaggle.com/atharva2620">Kaggle</a> ·
@@ -14,7 +15,7 @@ Software engineer at **Supply Wisdom** (Pune) and founder of **[Wani Connect](ht
 
 ### Featured work
 
-* **[Wani Connect](https://github.com/atharva2620/waniconnect)** — Founder/builder of [waniconnect.com](https://waniconnect.com). Equal-visibility Ladshakhiya Wani matrimony with mutual-interest chat and family-ready roles. (Live product; source private — public showcase here.)
+* **[Wani Connect](https://github.com/atharva2620/waniconnect)** — Founder/builder of [waniconnect.com](https://waniconnect.com) · [Play Store](https://play.google.com/store/apps/details?id=com.waniconnect.app). Equal-visibility Ladshakhiya Wani matrimony with mutual-interest chat and family-ready roles. (Live product; source private — public showcase here.)
 
 * **[Custom Domain-Adapted Model](https://github.com/atharva2620/custom-domain-adapted-model-release)** — Adaptive Intelligence Challenge (Adaption × HackCulture). Invented domain data, trained Gemma 3 4B with LoRA SFT via Tiny AutoScientist (~19.7k rows), **74.2% vs 25.8%** win rate vs base.  
   Weights: [Hugging Face](https://huggingface.co/atharva2620/adaption_northstar_support_sft) · [Kaggle](https://www.kaggle.com/datasets/atharva2620/adaption-northstar-support-sft)
@@ -41,7 +42,7 @@ Python · TypeScript · React · PyTorch / PEFT · FastAPI · Flutter · Postgre
 
 ### Currently
 
-- Scaling **Wani Connect** ([waniconnect.com](https://waniconnect.com))
+- Scaling **Wani Connect** ([web](https://waniconnect.com) · [Play Store](https://play.google.com/store/apps/details?id=com.waniconnect.app))
 - Shipping LLM adaptation + evaluation pipelines
 - Open to collaboration on **product engineering, LLM fine-tuning, and applied ML**
 - Reach out on [LinkedIn](https://linkedin.com/in/atharva2620)
